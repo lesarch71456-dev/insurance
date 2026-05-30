@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShieldLife — Start Protecting Our Future Together | Newly Married Couples</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ivory: #FAF7F4;
+      --ivory-deep: #F5F0EB;
+      --blush: #FFF0F2;
+      --blush-mid: #FDDDE2;
+      --blush-border: #F4C5CE;
+      --plum: #5C1A2A;
+      --plum-mid: #7A2438;
+      --plum-light: #A84460;
+      --plum-pale: #F9ECF0;
+      --rose-gold: #C8736A;
+      --dark-anchor: #2A0D14;
+      --body: #44403C;
+      --muted: #6B5B5E;
+      --soft-muted: #9D8C90;
+      --card-shadow: 0 4px 30px rgba(92,26,42,0.08);
+      --card-shadow-hover: 0 16px 48px rgba(92,26,42,0.16);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Jost', sans-serif;
+      background: var(--ivory);
+      color: var(--body);
+      overflow-x: hidden;
+      line-height: 1.65;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', serif;
+      line-height: 1.12;
+    }
+
+    /* ─── FADE-UP ANIMATION ─── */
+    .appear {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .appear.visible { opacity: 1; transform: translateY(0); }
+    .appear-d1 { transition-delay: 0.1s; }
+    .appear-d2 { transition-delay: 0.2s; }
+    .appear-d3 { transition-delay: 0.3s; }
+
+    /* ─── NAV ─── */
+    .nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(250,247,244,0.96);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--blush-border);
+      padding: 0 2rem;
+    }
+    .nav-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px;
+    }
+    .logo {
+      display: flex; align-items: center; gap: 0.6rem;
+      text-decoration: none;
+    }
+    .logo-mark { font-size: 1.3rem; }
+    .logo-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700; font-size: 1.25rem;
+      color: var(--plum); letter-spacing: 0.02em;
+    }
+    .logo-tag {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.65rem; font-weight: 600;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--plum-light);
+      background: var(--plum-pale);
+      border: 1px solid var(--blush-border);
+      padding: 0.2rem 0.6rem; border-radius: 20px;
+    }
+    .nav-right { display: flex; align-items: center; gap: 1.5rem; }
+    .nav-phone {
+      font-family: 'Jost', sans-serif; font-size: 0.85rem; font-weight: 500;
+      color: var(--plum); text-decoration: none;
+    }
+    .nav-cta {
+      background: var(--plum); color: #fff;
+      font-family: 'Jost', sans-serif; font-size: 0.82rem; font-weight: 600;
+      padding: 0.55rem 1.25rem; border-radius: 30px;
+      text-decoration: none; transition: background 0.2s, transform 0.15s;
+    }
+    .nav-cta:hover { background: var(--plum-mid); transform: translateY(-1px); }
+
+    /* ─── HERO ─── */
+    .hero {
+      background: var(--ivory);
+      padding: 5rem 2rem 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+    /* Organic blob shape — Layer 2 */
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -120px; right: -120px;
+      width: 600px; height: 600px;
+      border-radius: 60% 40% 50% 60% / 50% 60% 40% 50%;
+      background: radial-gradient(circle, rgba(92,26,42,0.06) 0%, rgba(92,26,42,0.02) 70%, transparent 100%);
+      pointer-events: none;
+    }
+    .hero-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 4rem;
+      align-items: center;
+      position: relative; z-index: 1;
+    }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-family: 'Jost', sans-serif;
+      font-size: 0.72rem; font-weight: 600;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--plum-light);
+      background: var(--plum-pale);
+      border: 1px solid var(--blush-border);
+      padding: 0.35rem 0.9rem; border-radius: 20px;
+      margin-bottom: 1.5rem;
+    }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.6rem, 5vw, 4.4rem);
+      font-weight: 700;
+      font-style: italic;
+      color: var(--dark-anchor);
+      margin-bottom: 1.5rem;
+      line-height: 1.08;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--plum);
+    }
+    .hero-sub {
+      font-size: 1.05rem; font-weight: 400;
+      color: var(--muted);
+      max-width: 500px;
+      margin-bottom: 2.25rem;
+      line-height: 1.78;
+    }
+    .btn-plum {
+      display: inline-block;
+      background: var(--plum); color: #fff;
+      font-family: 'Jost', sans-serif; font-size: 0.92rem; font-weight: 600;
+      padding: 1rem 2.2rem; border-radius: 30px;
+      text-decoration: none; border: none; cursor: pointer;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    }
+    .btn-plum:hover {
+      background: var(--plum-mid);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(92,26,42,0.25);
+    }
+    .hero-micro {
+      display: block; margin-top: 0.9rem;
+      font-size: 0.78rem; color: var(--soft-muted);
+    }
+    .hero-trust {
+      display: flex; flex-wrap: wrap; gap: 1rem;
+      margin-top: 1.75rem;
+    }
+    .trust-pill {
+      display: flex; align-items: center; gap: 0.4rem;
+      font-family: 'Jost', sans-serif;
+      font-size: 0.75rem; font-weight: 600;
+      color: var(--muted);
+    }
+    .trust-pill::before {
+      content: '';
+      display: inline-block;
+      width: 5px; height: 5px;
+      border-radius: 50%;
+      background: var(--plum-light);
+      flex-shrink: 0;
+    }
+
+    /* Hero visual — layered composition */
+    .hero-visual { position: relative; }
+    .hero-img-wrap {
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 24px 64px rgba(92,26,42,0.16), 0 4px 20px rgba(92,26,42,0.08);
+      border: 2px solid rgba(92,26,42,0.1);
+      position: relative;
+    }
+    .hero-img-wrap img {
+      width: 100%; height: 520px;
+      object-fit: cover; object-position: center top;
+      display: block;
+    }
+    /* Floating card — Layer 4 */
+    .hero-float-card {
+      position: absolute;
+      bottom: -22px; left: -28px;
+      background: var(--ivory);
+      border-radius: 14px;
+      padding: 1rem 1.3rem;
+      box-shadow: var(--card-shadow);
+      border: 1px solid var(--blush-border);
+      min-width: 200px;
+      z-index: 2;
+    }
+    .float-label {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.65rem; font-weight: 600;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--soft-muted); margin-bottom: 0.3rem;
+    }
+    .float-value {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.05rem; font-weight: 700;
+      color: var(--dark-anchor);
+    }
+    .float-sub {
+      font-size: 0.72rem; color: var(--plum-light); font-weight: 600;
+      margin-top: 0.15rem;
+    }
+
+    /* ─── STATS BAND ─── */
+    .stats-band {
+      background: var(--plum);
+      padding: 3.5rem 2rem;
+    }
+    .stats-grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+    }
+    .stat-item { text-align: center; }
+    .stat-number {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      font-weight: 700;
+      color: var(--blush-mid);
+      line-height: 1; margin-bottom: 0.4rem;
+    }
+    .stat-label {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.75rem; font-weight: 500;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: rgba(255,255,255,0.55);
+    }
+
+    /* ─── STORY ─── */
+    .story { background: var(--ivory); padding: 6rem 2rem; }
+    .story-inner { max-width: 1100px; margin: 0 auto; }
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 4rem; align-items: start;
+    }
+    .story-img-wrap {
+      border-radius: 20px; overflow: hidden;
+      box-shadow: 0 20px 56px rgba(92,26,42,0.12);
+      position: sticky; top: 100px;
+    }
+    .story-img-wrap img {
+      width: 100%; height: 480px;
+      object-fit: cover; display: block;
+    }
+    .story-tag {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.7rem; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--plum-light); margin-bottom: 1rem;
+      display: block;
+    }
+    .story h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.7rem, 3vw, 2.5rem);
+      font-weight: 700; font-style: italic;
+      color: var(--dark-anchor);
+      margin-bottom: 1.5rem;
+    }
+    .story p {
+      font-size: 0.97rem; color: var(--muted);
+      line-height: 1.85; margin-bottom: 1.1rem;
+    }
+    .story p strong { color: var(--dark-anchor); font-weight: 600; }
+    .pull-quote {
+      border-left: 3px solid var(--plum);
+      background: var(--blush);
+      border-radius: 0 12px 12px 0;
+      padding: 1.25rem 1.5rem;
+      margin: 2rem 0;
+    }
+    .pull-quote p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem; font-style: italic;
+      font-weight: 600; color: var(--plum);
+      line-height: 1.5; margin: 0;
+    }
+    .story-cta-wrap { margin-top: 2rem; }
+
+    /* ─── UNFORGETTABLE — FULL-WIDTH ITALIC BREAK ─── */
+    .italic-break {
+      overflow: hidden;
+      padding: 2rem 0;
+      background: var(--ivory);
+    }
+    .italic-break-inner {
+      white-space: nowrap;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3rem, 9vw, 9rem);
+      font-style: italic;
+      font-weight: 700;
+      color: var(--plum);
+      opacity: 0.12;
+      letter-spacing: -0.02em;
+      padding: 0 2rem;
+      animation: marquee-slow 18s linear infinite;
+      display: inline-block;
+    }
+    @keyframes marquee-slow {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* ─── PAIN SECTION ─── */
+    .pain { background: var(--ivory-deep); padding: 5rem 2rem; }
+    .pain-inner { max-width: 1200px; margin: 0 auto; }
+    .section-tag {
+      display: block;
+      font-family: 'Jost', sans-serif;
+      font-size: 0.7rem; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--plum-light); margin-bottom: 0.75rem;
+    }
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.9rem, 3.5vw, 2.8rem);
+      font-weight: 700; font-style: italic;
+      color: var(--dark-anchor); margin-bottom: 0.75rem;
+    }
+    .section-sub {
+      font-size: 0.97rem; color: var(--muted);
+      max-width: 580px; line-height: 1.72;
+    }
+    .pain-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .pain-card {
+      background: var(--blush);
+      border-left: 3px solid var(--plum);
+      border-radius: 0 16px 16px 0;
+      padding: 2rem;
+      box-shadow: var(--card-shadow);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .pain-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--card-shadow-hover);
+    }
+    .pain-icon { font-size: 2rem; margin-bottom: 1rem; }
+    .pain-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem; font-weight: 700;
+      color: var(--dark-anchor); margin-bottom: 0.65rem;
+    }
+    .pain-card p {
+      font-size: 0.88rem; color: var(--muted); line-height: 1.7;
+    }
+
+    /* ─── SOLUTION ─── */
+    .solution { background: var(--dark-anchor); padding: 5rem 2rem; }
+    .solution-inner { max-width: 1200px; margin: 0 auto; }
+    .solution-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 4rem; align-items: center;
+    }
+    .solution .section-tag { color: var(--blush-mid); }
+    .solution .section-title { color: #fff; margin-bottom: 1rem; }
+    .solution .section-sub { color: rgba(255,255,255,0.65); margin-bottom: 2rem; }
+    .solution-list { list-style: none; }
+    .solution-list li {
+      display: flex; align-items: flex-start; gap: 0.9rem;
+      padding: 0.9rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      font-size: 0.92rem; color: rgba(255,255,255,0.75);
+      line-height: 1.65;
+    }
+    .solution-list li:last-child { border-bottom: none; }
+    .s-check {
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      background: rgba(200,115,106,0.15);
+      border: 1px solid var(--rose-gold);
+      color: var(--rose-gold);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.65rem; flex-shrink: 0; margin-top: 2px;
+    }
+    .solution-cta-box {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 18px;
+      padding: 2.5rem;
+    }
+    .sol-box-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem; font-weight: 700; font-style: italic;
+      color: var(--blush-mid); margin-bottom: 1.5rem;
+    }
+    .sol-price {
+      padding: 1.2rem; margin-top: 1.5rem;
+      background: rgba(200,115,106,0.08);
+      border: 1px solid rgba(200,115,106,0.2);
+      border-radius: 10px;
+    }
+    .sol-price .from-label {
+      font-size: 0.72rem; font-weight: 600; color: var(--rose-gold);
+      letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.3rem;
+    }
+    .sol-price .price-value {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem; font-weight: 700; color: #fff;
+    }
+    .sol-price .price-suffix {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.9rem; font-weight: 400; color: rgba(255,255,255,0.45);
+    }
+    .solution-cta-btn {
+      display: block; text-align: center;
+      background: var(--rose-gold); color: #fff;
+      font-family: 'Jost', sans-serif; font-size: 0.9rem; font-weight: 600;
+      padding: 1rem 1.5rem; border-radius: 30px;
+      text-decoration: none; margin-top: 1.5rem;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .solution-cta-btn:hover { background: var(--plum-light); transform: translateY(-2px); }
+
+    /* ─── OFFER ─── */
+    .offer { background: var(--ivory); padding: 5rem 2rem; }
+    .offer-inner { max-width: 1200px; margin: 0 auto; }
+    .offer-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .offer-card {
+      background: var(--blush);
+      border: 1px solid var(--blush-border);
+      border-radius: 16px; padding: 2rem;
+      box-shadow: var(--card-shadow);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .offer-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--card-shadow-hover);
+    }
+    .offer-icon {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      background: var(--plum-pale);
+      border: 1px solid var(--blush-border);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; margin-bottom: 1.2rem;
+    }
+    .offer-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem; font-weight: 700;
+      color: var(--dark-anchor); margin-bottom: 0.5rem;
+    }
+    .offer-card p {
+      font-size: 0.87rem; color: var(--muted); line-height: 1.65;
+    }
+    .offer-tag {
+      display: inline-block; margin-top: 0.75rem;
+      font-size: 0.68rem; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--plum); background: var(--plum-pale);
+      padding: 0.2rem 0.6rem; border-radius: 4px;
+    }
+    .offer-cta-wrap { text-align: center; margin-top: 3rem; }
+
+    /* ─── TESTIMONIALS ─── */
+    .testimonials { background: var(--ivory-deep); padding: 5rem 2rem; }
+    .testi-inner { max-width: 1200px; margin: 0 auto; }
+    .testi-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .testi-card {
+      background: var(--blush);
+      border-left: 3px solid var(--plum);
+      border-radius: 0 16px 16px 0;
+      padding: 1.75rem;
+      box-shadow: var(--card-shadow);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .testi-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--card-shadow-hover);
+    }
+    .testi-stars { color: var(--rose-gold); font-size: 0.85rem; margin-bottom: 1rem; }
+    .testi-quote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.02rem; font-style: italic;
+      color: var(--dark-anchor); line-height: 1.75;
+      margin-bottom: 1.5rem;
+    }
+    .testi-author { display: flex; align-items: center; gap: 0.75rem; }
+    .testi-avatar {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--plum), var(--plum-mid));
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.9rem; font-weight: 700; color: var(--blush-mid);
+      flex-shrink: 0;
+    }
+    .testi-name {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.85rem; font-weight: 600; color: var(--dark-anchor);
+    }
+    .testi-role { font-size: 0.75rem; color: var(--soft-muted); }
+
+    /* ─── FAQ ─── */
+    .faq { background: var(--ivory); padding: 5rem 2rem; }
+    .faq-inner { max-width: 1200px; margin: 0 auto; }
+    .faq-list { max-width: 760px; margin: 3rem auto 0; }
+    .faq-item { border-bottom: 1px solid var(--blush-border); }
+    .faq-q {
+      width: 100%;
+      display: flex; align-items: center; justify-content: space-between;
+      background: none; border: none;
+      color: var(--dark-anchor);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.05rem; font-weight: 600;
+      text-align: left; padding: 1.25rem 0;
+      cursor: pointer; gap: 1rem;
+    }
+    .faq-chevron {
+      width: 26px; height: 26px; border-radius: 50%;
+      background: var(--plum-pale);
+      border: 1px solid var(--blush-border);
+      color: var(--plum);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.8rem; flex-shrink: 0;
+      transition: transform 0.25s, background 0.2s;
+    }
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+      background: var(--plum); color: #fff;
+      border-color: var(--plum);
+    }
+    .faq-a {
+      font-size: 0.9rem; color: var(--muted); line-height: 1.78;
+      max-height: 0; overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.25s;
+    }
+    .faq-item.open .faq-a { max-height: 300px; padding-bottom: 1.2rem; }
+
+    /* ─── GUARANTEE ─── */
+    .guarantee { background: var(--dark-anchor); padding: 5rem 2rem; }
+    .guarantee-inner {
+      max-width: 740px; margin: 0 auto; text-align: center;
+    }
+    .guarantee-badge {
+      width: 76px; height: 76px; border-radius: 50%;
+      background: rgba(200,115,106,0.1);
+      border: 2px solid rgba(200,115,106,0.3);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.9rem; margin: 0 auto 2rem;
+    }
+    .guarantee h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+      font-weight: 700; font-style: italic;
+      color: #fff; margin-bottom: 1rem;
+    }
+    .guarantee p {
+      font-size: 0.97rem; color: rgba(255,255,255,0.65);
+      line-height: 1.8; margin-bottom: 2rem;
+    }
+
+    /* ─── FINAL CTA FORM ─── */
+    .final-cta { background: var(--ivory); padding: 5rem 2rem; }
+    .final-cta-inner { max-width: 660px; margin: 0 auto; }
+    .final-cta-inner .section-title { text-align: center; }
+    .final-cta-inner .section-tag { display: block; text-align: center; }
+    .final-cta-inner > p { text-align: center; color: var(--muted); margin-top: 0.5rem; font-size: 0.95rem; }
+    .form-box {
+      background: var(--blush);
+      border: 1px solid var(--blush-border);
+      border-radius: 20px; padding: 2.5rem;
+      margin-top: 2.5rem;
+      box-shadow: var(--card-shadow);
+    }
+    .form-group { margin-bottom: 1.1rem; }
+    .form-group label {
+      display: block;
+      font-family: 'Jost', sans-serif;
+      font-size: 0.72rem; font-weight: 600;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--plum); margin-bottom: 0.35rem;
+    }
+    .form-group input, .form-group select {
+      width: 100%;
+      background: var(--ivory);
+      border: 1.5px solid var(--blush-border);
+      border-radius: 8px; padding: 0.8rem 1rem;
+      color: var(--dark-anchor);
+      font-family: 'Jost', sans-serif; font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      appearance: none;
+    }
+    .form-group input::placeholder { color: var(--soft-muted); }
+    .form-group input:focus, .form-group select:focus {
+      border-color: var(--plum);
+      box-shadow: 0 0 0 3px rgba(92,26,42,0.08);
+    }
+    .form-submit {
+      width: 100%;
+      background: var(--plum); color: #fff;
+      font-family: 'Jost', sans-serif; font-size: 0.95rem; font-weight: 600;
+      padding: 1.05rem; border: none; border-radius: 30px;
+      cursor: pointer; margin-top: 0.5rem;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    }
+    .form-submit:hover {
+      background: var(--plum-mid);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(92,26,42,0.25);
+    }
+    .form-disclaimer {
+      font-size: 0.74rem; color: var(--soft-muted);
+      margin-top: 1rem; text-align: center; line-height: 1.6;
+    }
+
+    /* ─── FOOTER ─── */
+    .footer { background: #1A0A0D; padding: 2rem; text-align: center; }
+    .footer p { font-size: 0.78rem; color: rgba(253,221,226,0.45); line-height: 1.9; }
+    .footer a { color: var(--blush-mid); text-decoration: none; }
+
+    /* ─── STICKY MOBILE CTA ─── */
+    .sticky-mobile-cta {
+      display: none; position: fixed;
+      bottom: 0; left: 0; right: 0; z-index: 200;
+      background: var(--plum); padding: 1rem 1.5rem;
+    }
+    .sticky-mobile-cta a {
+      color: #fff; font-family: 'Jost', sans-serif;
+      font-size: 0.9rem; font-weight: 600;
+      text-decoration: none; display: block; text-align: center;
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 1024px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero-visual { display: none; }
+      .story-grid { grid-template-columns: 1fr; }
+      .story-img-wrap { display: none; }
+      .solution-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .nav-cta { display: none; }
+      .pain-grid, .testi-grid, .offer-grid { grid-template-columns: 1fr; }
+      .sticky-mobile-cta { display: block; }
+      body { padding-bottom: 62px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">🛡</span>
+        <span class="logo-text">ShieldLife</span>
+      </a>
+      <span class="logo-tag">For Couples</span>
+      <div class="nav-right">
+        <a href="tel:+639175551298" class="nav-phone">+63 917 555 1298</a>
+        <a href="#protect" class="nav-cta">Start Protecting Our Future</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow">🤍 For Newly Married Couples — ShieldLife Philippines</div>
+        <h1>You Said <em>"I Do."</em><br>Now Protect<br>Everything That Comes Next.</h1>
+        <p class="hero-sub">Marriage is the beginning of a shared life. But most couples realize too late that building a future without protection is building on sand. One unexpected event can unravel everything you've just started.</p>
+        <a href="#protect" class="btn-plum">Start Protecting Our Future</a>
+        <span class="hero-micro">Free consultation · No obligation · 100% confidential</span>
+        <div class="hero-trust">
+          <span class="trust-pill">IC Licensed Agency</span>
+          <span class="trust-pill">500+ Families Protected</span>
+          <span class="trust-pill">₱0 Commitment Required</span>
+        </div>
+      </div>
+      <div class="hero-visual appear">
+        <div class="hero-img-wrap">
+          <img
+            src="https://images.pexels.com/photos/1648389/pexels-photo-1648389.jpeg?auto=compress&cs=tinysrgb&w=900&h=1040&fit=crop"
+            alt="Happy couple planning their future together"
+            loading="eager"
+          >
+        </div>
+        <div class="hero-float-card">
+          <div class="float-label">Next Step</div>
+          <div class="float-value">Free Couple's Assessment</div>
+          <div class="float-sub">✦ 30 minutes · No pressure</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAND -->
+  <section class="stats-band">
+    <div class="stats-grid">
+      <div class="stat-item appear">
+        <div class="stat-number">500+</div>
+        <div class="stat-label">Families Protected</div>
+      </div>
+      <div class="stat-item appear appear-d1">
+        <div class="stat-number">₱50M+</div>
+        <div class="stat-label">Coverage Issued</div>
+      </div>
+      <div class="stat-item appear appear-d2">
+        <div class="stat-number">4+</div>
+        <div class="stat-label">Years of Service</div>
+      </div>
+      <div class="stat-item appear appear-d3">
+        <div class="stat-number">98%</div>
+        <div class="stat-label">Client Retention</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story">
+    <div class="story-inner">
+      <div class="story-grid">
+        <div class="story-img-wrap appear">
+          <img
+            src="https://images.pexels.com/photos/3807571/pexels-photo-3807571.jpeg?auto=compress&cs=tinysrgb&w=760&h=960&fit=crop"
+            alt="Young couple planning for their family"
+          >
+        </div>
+        <div class="appear">
+          <span class="story-tag">A Story Every Couple Needs to Hear</span>
+          <h2>Jessa and Marco Had Everything Planned. Except This.</h2>
+          <p>They married in April. Jessa found out she was pregnant six weeks later. Life felt perfect — they had savings, a stable income, plans for a condo. They had time.</p>
+          <p>Then, in the 7th month, Marco collapsed at work. A ruptured appendix. Emergency surgery. Nine days in the ICU. When the dust settled, the hospital bill came to <strong>₱380,000</strong>. Their combined savings: <strong>₱90,000</strong>.</p>
+          <p>They borrowed the rest from both families. Marco recovered — but the debt took three years to repay. Their daughter, Mia, started life inside a cloud of financial pressure her parents never planned for.</p>
+          <div class="pull-quote">
+            <p>"We thought we had time. We thought nothing would happen to us yet. Every young couple does."</p>
+          </div>
+          <p>Jessa and Marco are fine now. They enrolled with ShieldLife a year later. But they wish they hadn't waited for a crisis to make the decision.</p>
+          <div class="story-cta-wrap">
+            <a href="#protect" class="btn-plum">Start Protecting Our Future</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UNFORGETTABLE — ITALIC MARQUEE BREAK -->
+  <div class="italic-break" aria-hidden="true">
+    <div class="italic-break-inner">
+      "We thought we had time." &nbsp;&nbsp;&nbsp; "We thought we had time." &nbsp;&nbsp;&nbsp; "We thought we had time." &nbsp;&nbsp;&nbsp; "We thought we had time." &nbsp;&nbsp;&nbsp; "We thought we had time." &nbsp;&nbsp;&nbsp;
+    </div>
+  </div>
+
+  <!-- PAIN -->
+  <section class="pain">
+    <div class="pain-inner">
+      <span class="section-tag">What No One Tells Newlyweds</span>
+      <h2 class="section-title">The Risks That Begin the Day You Say "I Do"</h2>
+      <p class="section-sub">Most couples focus on the wedding, the honeymoon, the apartment. Very few talk about what happens if one of them can't work, gets sick, or isn't there anymore.</p>
+      <div class="pain-grid">
+        <div class="pain-card appear">
+          <div class="pain-icon">💍</div>
+          <h3>No Safety Net as a New Couple</h3>
+          <p>Two incomes feel stable — until one disappears. Most Filipino couples in their late 20s have less than 6 months of household savings. A single medical emergency or income loss changes everything.</p>
+        </div>
+        <div class="pain-card appear appear-d1">
+          <div class="pain-icon">🏥</div>
+          <h3>Medical Debt Strains New Marriages</h3>
+          <p>Unexpected hospitalization costs average ₱150,000–₱500,000 in the Philippines. Couples who borrow to cover medical bills report it as one of the leading sources of relationship stress in the first 5 years.</p>
+        </div>
+        <div class="pain-card appear appear-d2">
+          <div class="pain-icon">👶</div>
+          <h3>Children Born Into Financial Pressure</h3>
+          <p>Starting a family without a financial safety net means your child's future depends entirely on nothing going wrong. That's not a plan. That's hope — and hope isn't enough when it matters most.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section class="solution">
+    <div class="solution-inner">
+      <div class="solution-grid">
+        <div class="appear">
+          <span class="section-tag">The ShieldLife Couple's Plan</span>
+          <h2 class="section-title">Protection Built for Two — Ready for Whatever Life Brings</h2>
+          <p class="section-sub">A properly structured couple's plan doesn't just protect you from the worst. It builds the foundation your family needs to grow on solid ground.</p>
+          <ul class="solution-list">
+            <li>
+              <span class="s-check">✓</span>
+              <span><strong style="color:#fff">Income Replacement</strong> — If one partner can no longer earn, the household income continues.</span>
+            </li>
+            <li>
+              <span class="s-check">✓</span>
+              <span><strong style="color:#fff">Critical Illness Coverage</strong> — 36 conditions covered. Medical bills paid without touching savings.</span>
+            </li>
+            <li>
+              <span class="s-check">✓</span>
+              <span><strong style="color:#fff">Education Fund</strong> — Your future children's tuition grows from day one, no matter what happens.</span>
+            </li>
+            <li>
+              <span class="s-check">✓</span>
+              <span><strong style="color:#fff">Wealth Building (VUL)</strong> — Your premiums invest in the market — building a retirement fund as you build your life.</span>
+            </li>
+          </ul>
+        </div>
+        <div class="solution-cta-box appear appear-d1">
+          <div class="sol-box-title">A Couple's Plan That Grows With You</div>
+          <ul class="solution-list" style="margin-top:0">
+            <li><span class="s-check">✓</span><span style="color:rgba(255,255,255,0.7)">Death benefit up to ₱5M per partner</span></li>
+            <li><span class="s-check">✓</span><span style="color:rgba(255,255,255,0.7)">Critical illness rider (36 conditions)</span></li>
+            <li><span class="s-check">✓</span><span style="color:rgba(255,255,255,0.7)">Education savings component</span></li>
+            <li><span class="s-check">✓</span><span style="color:rgba(255,255,255,0.7)">Investment-linked growth</span></li>
+            <li><span class="s-check">✓</span><span style="color:rgba(255,255,255,0.7)">Disability income protection</span></li>
+          </ul>
+          <div class="sol-price">
+            <div class="from-label">Starting from</div>
+            <div class="price-value">₱1,500 <span class="price-suffix">/month per partner</span></div>
+          </div>
+          <a href="#protect" class="solution-cta-btn">Start Protecting Our Future</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER -->
+  <section class="offer">
+    <div class="offer-inner">
+      <div style="text-align:center">
+        <span class="section-tag">What You Get — 100% Free</span>
+        <h2 class="section-title" style="max-width:100%">Your Free Couple's Financial Assessment Includes:</h2>
+      </div>
+      <div class="offer-grid">
+        <div class="offer-card appear">
+          <div class="offer-icon">📊</div>
+          <h3>Household Needs Analysis</h3>
+          <p>We map out your combined income, shared expenses, debts, and future plans — to calculate exactly what coverage protects your household if one income disappears.</p>
+          <span class="offer-tag">Free Assessment</span>
+        </div>
+        <div class="offer-card appear appear-d1">
+          <div class="offer-icon">🎓</div>
+          <h3>Education Fund Projection</h3>
+          <p>Starting now vs. waiting 5 years. We'll show you the real numbers — how much your future child's education fund grows depending on when you start.</p>
+          <span class="offer-tag">Free Assessment</span>
+        </div>
+        <div class="offer-card appear appear-d2">
+          <div class="offer-icon">💰</div>
+          <h3>Retirement Gap Review</h3>
+          <p>As a couple, what does your retirement look like combined? We calculate the gap between SSS projections and what you actually need — and how a VUL bridges it.</p>
+          <span class="offer-tag">Free Assessment</span>
+        </div>
+        <div class="offer-card appear appear-d3">
+          <div class="offer-icon">🛡</div>
+          <h3>Plan Comparison (Side by Side)</h3>
+          <p>We present the 2–3 plans that best fit your situation — with full breakdowns of what each peso protects, so you can make the right decision together.</p>
+          <span class="offer-tag">Free Assessment</span>
+        </div>
+      </div>
+      <div class="offer-cta-wrap">
+        <a href="#protect" class="btn-plum">Start Protecting Our Future</a>
+        <p style="margin-top:0.9rem;font-size:0.8rem;color:var(--soft-muted)">30 minutes · No obligation · No pressure sales · 100% confidential</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="testi-inner">
+      <span class="section-tag">Real Couples. Real Decisions.</span>
+      <h2 class="section-title">What Other Couples Say About ShieldLife</h2>
+      <div class="testi-grid">
+        <div class="testi-card appear">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"We got married in 2022 and enrolled with ShieldLife a month later. It felt early. Now, two years on, I can't imagine not having it. Our plan is growing and we sleep easy knowing our future daughter is covered from day one."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">KR</div>
+            <div>
+              <div class="testi-name">Kristine & Ramon Aguilar</div>
+              <div class="testi-role">Newlyweds — Cebu City</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card appear appear-d1">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"My husband had a medical emergency 8 months after we married. Because we had a critical illness rider from ShieldLife, we didn't need to borrow from our families. The payout came through in 2 weeks. Nothing could have prepared us more."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">LP</div>
+            <div>
+              <div class="testi-name">Lara Pineda-Ocampo</div>
+              <div class="testi-role">Teacher & Nurse — Davao City</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card appear appear-d2">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"We were skeptical of insurance agents. Daniel didn't try to sell us anything in the first meeting — he just asked questions and showed us numbers. We signed up the following week because it made complete sense, not because we were pressured."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">MJ</div>
+            <div>
+              <div class="testi-name">Marco & Jov Torres</div>
+              <div class="testi-role">Young professionals — Manila</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="faq-inner">
+      <div style="text-align:center">
+        <span class="section-tag">Couple Questions</span>
+        <h2 class="section-title" style="max-width:100%">What Couples Ask Us Most</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Can we get a single plan that covers both of us?
+            <div class="faq-chevron">▾</div>
+          </button>
+          <div class="faq-a">Yes. We structure plans for couples that cover both partners under separate policies with linked premiums — so both of you are protected and the costs remain within your shared budget. Daniel will walk you through the exact structure in your free assessment.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            We're expecting our first child. Should we wait until after the birth?
+            <div class="faq-chevron">▾</div>
+          </button>
+          <div class="faq-a">No — now is actually the best time to start. Premiums are lowest when you're young and healthy. Getting coverage before the birth means you and your partner are protected throughout the pregnancy and your child is set up with an education fund from the earliest possible point.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            What if one of us is already covered by company HMO?
+            <div class="faq-chevron">▾</div>
+          </button>
+          <div class="faq-a">HMO covers hospitalization costs — but it doesn't replace your income if you can't work, doesn't build investment value, and disappears when you leave your company. A ShieldLife plan works alongside your HMO to cover what it doesn't — especially income protection and long-term wealth building.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            How much should we budget for this as a couple?
+            <div class="faq-chevron">▾</div>
+          </button>
+          <div class="faq-a">The free assessment tells us exactly that. Most young couples are surprised to find that meaningful protection starts at ₱1,500–₱3,000 per month per partner — often less than a single dinner out per week. The assessment shows you options across different budget ranges so you choose with full information.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUARANTEE -->
+  <section class="guarantee">
+    <div class="guarantee-inner">
+      <div class="guarantee-badge">🛡</div>
+      <h2>If It's Not Right For You, We'll Tell You So.</h2>
+      <p>Our job isn't to sell you a product. It's to show you a picture of your financial reality and help you decide what to do about it. If the free assessment shows that you're already well-covered and don't need us, we'll tell you that — and you'll leave better informed than when you arrived.</p>
+      <p>No scripts. No tactics. No uncomfortable follow-up calls. Just honest advice from a licensed financial advisor who believes your confidence matters more than a quick sale.</p>
+      <a href="#protect" class="btn-plum" style="background:var(--rose-gold)">Start Protecting Our Future</a>
+    </div>
+  </section>
+
+  <!-- FINAL CTA FORM -->
+  <section class="final-cta" id="protect">
+    <div class="final-cta-inner">
+      <span class="section-tag">One Step Together</span>
+      <h2 class="section-title">Get Your Free Couple's Financial Assessment</h2>
+      <p>Fill in your details and our team will reach out within 24 hours to schedule your free, no-obligation consultation — in person or via video call.</p>
+      <div class="form-box">
+        <form onsubmit="return false;">
+          <div class="form-group">
+            <label>Your Full Name</label>
+            <input type="text" placeholder="e.g. Jessa Morales">
+          </div>
+          <div class="form-group">
+            <label>Partner's Name (Optional)</label>
+            <input type="text" placeholder="e.g. Marco Morales">
+          </div>
+          <div class="form-group">
+            <label>Mobile Number</label>
+            <input type="tel" placeholder="e.g. 09175551298">
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="e.g. jessa@email.com">
+          </div>
+          <div class="form-group">
+            <label>Your Primary Goal</label>
+            <select>
+              <option value="">What matters most to you right now?</option>
+              <option>Protect our income if something happens</option>
+              <option>Save for our children's education</option>
+              <option>Build a retirement fund together</option>
+              <option>Get critical illness coverage</option>
+              <option>All of the above</option>
+            </select>
+          </div>
+          <button type="submit" class="form-submit">Start Protecting Our Future →</button>
+          <p class="form-disclaimer">🔒 Your details are private and never shared. No spam. Our team will contact you within 24 hours.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>
+      <strong style="color:var(--blush-mid)">ShieldLife Financial Solutions</strong><br>
+      Business Park, Cebu City, Philippines &nbsp;|&nbsp;
+      <a href="tel:+639175551298">+63 917 555 1298</a> &nbsp;|&nbsp;
+      <a href="mailto:hello@shieldlifefinancial.ph">hello@shieldlifefinancial.ph</a><br>
+      Licensed by the Insurance Commission of the Philippines &nbsp;|&nbsp; © 2025 ShieldLife Financial Solutions
+    </p>
+  </footer>
+
+  <!-- STICKY MOBILE CTA -->
+  <div class="sticky-mobile-cta">
+    <a href="#protect">🛡 Start Protecting Our Future — Free Assessment</a>
+  </div>
+
+  <script>
+    // Fade-up on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.appear').forEach(el => observer.observe(el));
+
+    // FAQ toggle
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+  </script>
+
+</body>
+</html>
